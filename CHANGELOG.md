@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Wazuh 4.14.12 support.** The supported range is now 4.8.0 – 4.14.12 and 5.0.0. The 4.14.12 API specification differs from 4.14.11 only in example values, so nothing in the server changes. `WAZUH_COMPATIBILITY.md` notes what the release changes in vulnerability findings and package inventory.
+
 ### Fixed
 
 - A local vulnerability feed (`WAZUH_VULN_KEV_URL`, `WAZUH_VULN_EPSS_URL`) given as a Windows path such as `C:\feeds\kev.json` or as a `file:///C:/...` URL could not be read, so priorities that need it came back `unknown`. Percent-encoding in `file://` URLs, such as `%20`, is now decoded on every platform.
