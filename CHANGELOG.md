@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Grafana dashboard for the Prometheus metrics at `/metrics` (`deploy/grafana/wazuh-mcp-server.json`): request and error rate by endpoint, latency percentiles, tool calls, connections, sessions, cache hit ratio, and memory against `MAX_MEMORY_MB`. See [Grafana dashboard](docs/OPERATIONS.md#grafana-dashboard).
+
 ### Changed
 
 - **Wazuh 4.14.12 support.** The supported range is now 4.8.0 – 4.14.12 and 5.0.0. The 4.14.12 API specification differs from 4.14.11 only in example values, so nothing in the server changes. `WAZUH_COMPATIBILITY.md` notes what the release changes in vulnerability findings and package inventory.
